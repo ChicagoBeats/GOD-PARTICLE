@@ -19,3 +19,22 @@ drawn as full faceplate), Category Dice (random within current category
 only), Transform above Mutate/Mutate+ (endless same-preset/same-key core
 rebuild), 12 section randomizers + Randomize Everything, warm caps
 cutoff<=4200/res<=1.6/drive<=.14, no screech/tapping/drums.
+
+FINISHED 100% interfaces update:
+- 3 embedded interface skins in Source/: artwork.jpg (MAIN),
+  soundDesign.jpg (EDIT/FX/ARP/OPTIONS/INFO), oneShot.jpg (1-SHOT),
+  all 1536x1152, embedded via JUCE BinaryData, matching theme/keyboard.
+- Tabs: MAIN / EDIT / FX / ARP / 1-SHOT / OPTIONS / INFO, all connected.
+- EDIT sound design: OSC A/B/C wave/level/detune/octave, sub, FM, layer/
+  sample/mic blend, filter type/cutoff/res/env, ADSR, LFO shape/rate/depth,
+  vibrato, mod>cutoff/pitch, Quad 1-4, glide, character, Macro 1-4, mixer.
+- FX: chorus rate/depth, delay time/feedback, reverb size/damp, drive, EQ.
+- ARP: arp + clip sequencer toggles, mode/pattern, rate/gate/octaves.
+- 1-SHOT: load button + drag-drop, one-shot/synth volumes, blend, pitch, loop.
+- OPTIONS: quality, multisample core, sample/mic blend, velocity curve,
+  master tune, output, UI size 25-200% (40% default).
+- INFO page with full feature list.
+- Randomizers: section dice + padlock per section (OSC, Filter, Env, LFO/Mod,
+  Quad, Character, Mixer, FX, Arp, 1-Shot, Options), Randomize Everything,
+  Category Dice, Transform above Mutate/Mutate+.
+- Every control is an APVTS parameter wired into the processor DSP.

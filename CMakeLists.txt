@@ -17,7 +17,7 @@ juce_add_plugin(GodParticle
   PLUGIN_MANUFACTURER_CODE HzBd PLUGIN_CODE GdPt
   FORMATS VST3 Standalone IS_SYNTH TRUE NEEDS_MIDI_INPUT TRUE
   VST3_CATEGORIES Instrument)
-juce_add_binary_data(GodParticleData SOURCES Source/artwork.jpg)
+juce_add_binary_data(GodParticleData SOURCES Source/artwork.jpg Source/soundDesign.jpg Source/oneShot.jpg)
 target_sources(GodParticle PRIVATE Source/PluginProcessor.cpp Source/PluginEditor.cpp)
 target_link_libraries(GodParticle PRIVATE GodParticleData)
 target_compile_definitions(GodParticle PUBLIC JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
